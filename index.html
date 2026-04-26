@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keerthi Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: rgba(0,0,0,0.9);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h1 {
+      color: #ffd700;
+      font-weight: 600;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 15px;
+    }
+
+    nav ul li:hover {
+      color: #ffd700;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 80px;
+    }
+
+    .hero-text {
+      max-width: 520px;
+    }
+
+    .hero-text h2 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-text span {
+      color: #ffd700;
+    }
+
+    .hero-text p {
+      color: #ccc;
+      font-size: 16px;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: #ffd700;
+      border: none;
+      color: black;
+      font-weight: 600;
+      border-radius: 25px;
+      cursor: pointer;
+    }
+
+    .hero img {
+      width: 360px;
+      border-radius: 20px;
+      border: 3px solid #ffd700;
+    }
+
+    /* Sections */
+    section {
+      padding: 100px 80px;
+      text-align: center;
+    }
+
+    h3 {
+      color: #ffd700;
+      margin-bottom: 25px;
+      font-size: 2.2rem;
+    }
+
+    section p {
+      max-width: 800px;
+      margin: auto;
+      color: #ccc;
+    }
+
+    /* Cards */
+    .cards {
+      margin-top: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #111;
+      padding: 25px;
+      border-radius: 15px;
+      border: 1px solid #222;
+      text-align: left;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #ffd700;
+    }
+
+    .card h4 {
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    /* Explore link */
+    .explore {
+      display: inline-block;
+      margin-top: 15px;
+      color: #ffd700;
+      text-decoration: underline;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    /* Contact */
+    #contact p {
+      margin-top: 10px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 30px;
+      text-align: center;
+      background: #111;
+    }
+
+    .socials {
+      margin-top: 10px;
+    }
+
+    .socials a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: #ffd700;
+      font-weight: 500;
+    }
+
+    .socials a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 120px 20px 40px;
+      }
+
+      nav {
+        padding: 15px 20px;
+      }
+
+      .hero img {
+        margin-top: 20px;
+        width: 260px;
+      }
+
+      section {
+        padding: 80px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Keerthi</h1>
+    <ul>
+      <li onclick="scrollToSection('home')">Home</li>
+      <li onclick="scrollToSection('about')">About</li>
+      <li onclick="scrollToSection('projects')">Projects</li>
+      <li onclick="scrollToSection('contact')">Contact</li>
+    </ul>
+  </nav>
+
+  <!-- HERO (UNCHANGED) -->
+  <div class="hero" id="home">
+    <div class="hero-text">
+      <h2>Hello, I'm <span>Keerthi Beenapati</span></h2>
+      <p>
+        AI Developer | Frontend Engineer | Smart Systems Designer  
+        Building intelligent solutions for real-world problems.
+      </p>
+      <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+    </div>
+
+    <img src="img.jpg" alt="Profile Image">
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h3>About Me</h3>
+    <p>
+      I am a dedicated AI Developer and Frontend Engineer with strong expertise in machine learning, 
+      data analysis, and modern web technologies. I specialize in developing intelligent systems 
+      that address real-world challenges with efficiency and innovation. <br><br>
+
+      My work focuses on predictive modeling, responsive UI design, and integrating AI-driven 
+      solutions into scalable platforms. I am passionate about continuous learning and creating 
+      impactful solutions in healthcare, cybersecurity, and public safety domains.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h3>Projects</h3>
+
+    <div class="cards">
+
+      <div class="card">
+        <h4>Crime Prediction Using Machine Learning Algorithm</h4>
+        <p>
+          Developed a predictive system using historical crime data to identify high-risk zones 
+          and patterns. This helps law enforcement agencies take proactive measures for public safety.
+        </p>
+        <span class="explore">Explore Now →</span>
+      </div>
+
+      <div class="card">
+        <h4>Heart Disease Prediction Using Hybrid Machine Learning Algorithm</h4>
+        <p>
+          Built a hybrid ML model combining multiple algorithms to improve prediction accuracy, 
+          enabling early diagnosis and supporting healthcare decision-making.
+        </p>
+        <span class="explore">Explore Now →</span>
+      </div>
+
+      <div class="card">
+        <h4>Quick Phishing Detection</h4>
+        <p>
+          Designed a real-time phishing detection system that analyzes URLs and web data 
+          to detect malicious threats and enhance cybersecurity protection.
+        </p>
+        <span class="explore">Explore Now →</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h3>Contact</h3>
+    <p>📧 keerthi@email.com</p>
+    <p>📍 India</p>
+    <p>💼 Open to opportunities</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Keerthi Beenapati</p>
+    <div class="socials">
+      <a href="#">Twitter</a>
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+  </script>
+
+</body>
+</html>
